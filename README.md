@@ -1,30 +1,27 @@
-<div align="center">
-  <img src="assets/profile-header.png" width="900" alt="Fatih Tsaqif — developer portfolio for browser tools and applied Python">
-  <p><a href="https://tools.luminaspace.id/"><strong>Open live app</strong></a> · <a href="https://github.com/fatihtsaqifrp/Myworkingtools">View source</a> · <a href="https://github.com/users/fatihtsaqifrp/projects/1/views/3">v3.0 roadmap</a></p>
-</div>
+# Fatih Tsaqif
 
-## Featured project
+I help teams adopt software, teach coding, and build web tools. My work spans implementation, technology education, and browser-based product development.
 
-### Fatih Working Tools
+**[Portfolio and experience](https://fatih.luminaspace.id/)** · [Live application](https://tools.luminaspace.id/) · [Product roadmap](https://github.com/users/fatihtsaqifrp/projects/1/views/3)
 
-A browser workspace for PDF, OCR, Office, finance, and live collaboration. Built with **React, TypeScript, Web Workers, and Node.js**.
+## Featured work · Fatih Working Tools
 
-| What to try | What it shows |
+A browser workspace for PDF, OCR, Office, finance, and video collaboration. In the example below, two sample PDFs are merged in the browser and the result can go straight to another tool for compression, signing, or redaction.
+
+[![Fatih Working Tools shows a completed two-page PDF merge with options to continue to another tool](assets/pdf-workflow.png)](https://tools.luminaspace.id/)
+
+| Design decision | Where to see it |
 | --- | --- |
-| **Scan, read, and continue** | Pass a compatible scan to OCR, then continue with the extracted text or a PDF without uploading the same file again. |
-| **Back up and restore** | Export supported workspace data and preview a backup before restoring it. |
-| **Host a video room** | Join by link, share a screen, or record on your device. |
+| Process large files off the main UI thread | [Web Workers and architecture](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/ARCHITECTURE.md) |
+| Move compatible files between tools in the same tab | [PDF, scanner, and OCR user flows](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/FEATURE-FLOWS.md#pdf-scanner-dan-ocr) |
+| Test successful runs and recovery paths | [Verification notes](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/VERIFICATION.md) |
 
-[User flows and diagrams](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/FEATURE-FLOWS.md) · [Architecture](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/ARCHITECTURE.md) · [Testing and verification](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/VERIFICATION.md)
+[Source code](https://github.com/fatihtsaqifrp/Myworkingtools) · [v3.0 plan](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/docs/ROADMAP-V3.md)
 
-## Selected projects
+## Other projects
 
-| Project | Focus | Stack |
-| --- | --- | --- |
-| [Course scheduling](https://github.com/fatihtsaqifrp/aiml) | Compare Particle Swarm Optimization and Genetic Algorithms with convergence plots and teaching materials. | Python |
-| [Reinforcement learning playground](https://github.com/fatihtsaqifrp/Reinforcement-automaticdrivingcar) | Explore PPO and imitation learning with a playable car racing simulation. | Python, Gymnasium, Pygame |
-| [Admin dashboard case study](https://github.com/fatihtsaqifrp/Admindashboardcase) | Explore a sales dashboard prototype built around mock data. | JavaScript, HTML, CSS |
-
-## How I work
-
-I document the user flow, test the main path and recovery cases, and track what has shipped separately from planned work. The [Myworkingtools release notes](https://github.com/fatihtsaqifrp/Myworkingtools/blob/main/CHANGELOG.md) and [v3.0 project timeline](https://github.com/users/fatihtsaqifrp/projects/1/views/3) show both sides of that process.
+| Project | What it covers |
+| --- | --- |
+| [Admin dashboard case study](https://github.com/fatihtsaqifrp/Admindashboardcase) | Sales dashboard prototype with JavaScript and mock data. |
+| [Course scheduling](https://github.com/fatihtsaqifrp/aiml) | A Python teaching module comparing Particle Swarm Optimization and Genetic Algorithms. |
+| [Reinforcement learning playground](https://github.com/fatihtsaqifrp/Reinforcement-automaticdrivingcar) | A car racing simulation with PPO, gameplay recording, and imitation learning examples. |
