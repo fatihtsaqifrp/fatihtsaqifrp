@@ -1,16 +1,18 @@
 # Fatih Tsaqif
 
-![Fatih Tsaqif — Technology education and software implementation](assets/profile-cover.jpg)
+![Illustrated banner of Fatih Tsaqif, technology educator and implementation specialist based in Indonesia](assets/fatih-banner.jpg)
 
 I help teams adopt software, teach coding, and build web tools. My work spans implementation, technology education, and browser-based product development.
 
 **[Portfolio and experience](https://fatih.luminaspace.id/)** · [Live application](https://tools.luminaspace.id/) · [Product roadmap](https://github.com/users/fatihtsaqifrp/projects/1/views/3)
 
-## Featured work · Fatih Working Tools
+<h2><img src="assets/working-tools-mark.svg" width="25" height="25" alt=""> Fatih Working Tools</h2>
 
-A browser workspace for PDF, OCR, Office, finance, and video collaboration. In the example below, two sample PDFs are merged in the browser and the result can go straight to another tool for compression, signing, or redaction.
+A browser workspace for PDF, OCR, Office, finance, and video collaboration. Built with React, TypeScript, Web Workers, and Node.js.
 
-[![Fatih Working Tools shows a completed two-page PDF merge with options to continue to another tool](assets/pdf-workflow.png)](https://tools.luminaspace.id/)
+[![Two friendly paper characters go into a yellow tray and come out as one document](assets/document-doodles.jpg)](https://tools.luminaspace.id/)
+
+*Two PDFs walk into a tray. One walks out.*
 
 | Design decision | Where to see it |
 | --- | --- |
