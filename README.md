@@ -1,5 +1,7 @@
 # Fatih Tsaqif
 
+![Fatih Tsaqif — Technology education and software implementation](assets/profile-cover.jpg)
+
 I help teams adopt software, teach coding, and build web tools. My work spans implementation, technology education, and browser-based product development.
 
 **[Portfolio and experience](https://fatih.luminaspace.id/)** · [Live application](https://tools.luminaspace.id/) · [Product roadmap](https://github.com/users/fatihtsaqifrp/projects/1/views/3)
